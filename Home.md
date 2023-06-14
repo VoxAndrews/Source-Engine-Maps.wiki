@@ -1,0 +1,3 @@
+# Welcome to the Source Engine Maps wiki!
+
+Here, you will be able to learn more about each of the maps I made, from their basis, to how you can go about compiling and running them. As stated in the README, these maps are distributed under the [GNU General Public License v3.0](https://choosealicense.com/licenses/gpl-3.0/ "GNU General Public License v3.0"), so if you are going to edit and redistribute them, please include a copy of the licence and any changes you have made to the maps, and which maps.
