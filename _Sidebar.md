@@ -1,4 +1,5 @@
-- [[Home]]
-  - [[Map Assets]]
+[[Home]]
+
+[[Map Assets]]
   ## Maps
 - [[Waning Void (SCRAPPED)]]
